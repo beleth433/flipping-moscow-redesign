@@ -24,25 +24,25 @@
   // =========================================================================
   const SCENES = [
     {
-      title: "01 · Кухня-гостиная",
+      title: "01 · Гостиная",
       video: "assets/generated/ba-1-video.mp4",
       before: "assets/generated/ba-1-before.jpg",
       after: "assets/generated/ba-1-after.jpg",
-      caption: "<strong>Кухня-гостиная:</strong> бетонная коробка → современный интерьер, который продаётся без торга в первые недели экспозиции."
+      caption: "<strong>Гостиная:</strong> бетонная коробка → современный интерьер, который продаётся без торга в первые недели экспозиции."
     },
     {
-      title: "02 · Мастер-спальня",
+      title: "02 · Кухня-гостиная",
       video: "assets/generated/ba-2-video.mp4",
       before: "assets/generated/ba-2-before.jpg",
       after: "assets/generated/ba-2-after.jpg",
-      caption: "<strong>Мастер-спальня:</strong> выверенная геометрия, тёплый свет и нейтральная палитра под максимум целевых покупателей."
+      caption: "<strong>Кухня-гостиная:</strong> встроенная мебель до потолка, тёплый свет и функциональная планировка под максимум целевых покупателей."
     },
     {
-      title: "03 · Студия под ключ",
+      title: "03 · Мастер-спальня",
       video: "assets/generated/ba-3-video.mp4",
       before: "assets/generated/ba-3-before.jpg",
       after: "assets/generated/ba-3-after.jpg",
-      caption: "<strong>Студия под ключ:</strong> максимальная ликвидность в сегменте от 6 млн ₽ — быстрая продажа в ипотеку или за наличные."
+      caption: "<strong>Мастер-спальня:</strong> стеновые панели, скрытая подсветка и выверенная палитра — быстрая продажа в ипотеку или за наличные."
     }
   ];
 
@@ -50,6 +50,7 @@
   const baVideoLayer = document.getElementById("baVideoLayer");
   const baCompareLayer = document.getElementById("baCompareLayer");
   const baVideo = document.getElementById("baVideo");
+  const baVideoStatus = document.getElementById("baVideoStatus");
   const baBeforeImg = document.getElementById("baBeforeImg");
   const baAfterImg = document.getElementById("baAfterImg");
   const baRange = document.getElementById("baRange");
@@ -63,6 +64,11 @@
   let currentMode = "video";
   let userScrolledDown = false;
   let autoPlayedOnce = false;
+  let loadToken = 0;
+
+  const setStatus = (txt) => {
+    if (baVideoStatus) baVideoStatus.textContent = txt;
+  };
 
   const setSliderPos = (pct) => {
     const clamped = Math.max(0, Math.min(100, Number(pct)));
@@ -71,6 +77,30 @@
     }
     if (baRange && Number(baRange.value) !== clamped) {
       baRange.value = String(clamped);
+    }
+  };
+
+  const playCurrentVideo = (token) => {
+    if (!baVideo) return;
+    baVideo.muted = true;
+    const startPlayback = () => {
+      if (token !== loadToken || currentMode !== "video") return;
+      try {
+        baVideo.currentTime = 0;
+      } catch (_) {}
+      setStatus("Таймлапс ремонта · с бетона до сдачи");
+      const p = baVideo.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(() => {});
+      }
+    };
+
+    if (baVideo.readyState >= 2) {
+      startPlayback();
+    } else {
+      setStatus("Загрузка таймлапса…");
+      baVideo.addEventListener("canplay", startPlayback, { once: true });
+      baVideo.load();
     }
   };
 
@@ -90,30 +120,64 @@
 
   const loadScene = (idx, autoPlay) => {
     currentScene = idx;
+    loadToken += 1;
+    const token = loadToken;
     const s = SCENES[idx];
+
     baTabs.forEach((btn, i) => {
       btn.classList.toggle("is-active", i === idx);
       btn.setAttribute("aria-selected", String(i === idx));
     });
+
     baBeforeImg.src = s.before;
     baAfterImg.src = s.after;
     baCaptionText.innerHTML = s.caption;
 
     baVideo.pause();
     baVideo.poster = s.before;
-    baVideo.src = s.video;
-    baVideo.currentTime = 0;
-    baVideo.load();
+    baVideo.setAttribute("src", s.video);
 
     if (autoPlay && currentMode === "video") {
-      baVideo.play().catch(() => {});
+      setStatus("Загрузка таймлапса…");
+      const startLoaded = () => {
+        if (token !== loadToken || currentMode !== "video") return;
+        baVideo.muted = true;
+        try {
+          baVideo.currentTime = 0;
+        } catch (_) {}
+        setStatus("Таймлапс ремонта · с бетона до сдачи");
+        const p = baVideo.play();
+        if (p && typeof p.catch === "function") {
+          p.catch(() => {});
+        }
+      };
+      baVideo.addEventListener("canplay", startLoaded, { once: true });
+      baVideo.load();
+    } else {
+      baVideo.load();
     }
   };
+
+  if (baVideo) {
+    baVideo.addEventListener("ended", () => {
+      setStatus("Готово · нажмите «Повторить» или сравните вручную");
+    });
+    baVideo.addEventListener("click", () => {
+      if (baVideo.ended) {
+        loadToken += 1;
+        playCurrentVideo(loadToken);
+      } else if (baVideo.paused) {
+        baVideo.play().catch(() => {});
+      } else {
+        baVideo.pause();
+      }
+    });
+  }
 
   baTabs.forEach((btn) => {
     btn.addEventListener("click", () => {
       const idx = Number(btn.dataset.scene);
-      loadScene(idx, true);
+      loadScene(idx, currentMode === "video");
     });
   });
 
@@ -121,8 +185,8 @@
     btn.addEventListener("click", () => {
       setMode(btn.dataset.mode);
       if (btn.dataset.mode === "video") {
-        baVideo.currentTime = 0;
-        baVideo.play().catch(() => {});
+        loadToken += 1;
+        playCurrentVideo(loadToken);
       }
     });
   });
@@ -130,8 +194,8 @@
   if (baReplayBtn) {
     baReplayBtn.addEventListener("click", () => {
       setMode("video");
-      baVideo.currentTime = 0;
-      baVideo.play().catch(() => {});
+      loadToken += 1;
+      playCurrentVideo(loadToken);
     });
   }
 
@@ -166,7 +230,8 @@
             entry.intersectionRatio >= 0.62
           ) {
             autoPlayedOnce = true;
-            baVideo.play().catch(() => {});
+            loadToken += 1;
+            playCurrentVideo(loadToken);
           }
         });
       },

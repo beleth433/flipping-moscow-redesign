@@ -127,9 +127,9 @@
 
         <div class="ba-controls">
           <div class="ba-tabs" role="tablist" aria-label="Выбор объекта трансформации">
-            <button type="button" class="ba-tab is-active" data-scene="0" role="tab" aria-selected="true">01 · Кухня-гостиная</button>
-            <button type="button" class="ba-tab" data-scene="1" role="tab" aria-selected="false">02 · Мастер-спальня</button>
-            <button type="button" class="ba-tab" data-scene="2" role="tab" aria-selected="false">03 · Студия под ключ</button>
+            <button type="button" class="ba-tab is-active" data-scene="0" role="tab" aria-selected="true">01 · Гостиная</button>
+            <button type="button" class="ba-tab" data-scene="1" role="tab" aria-selected="false">02 · Кухня-гостиная</button>
+            <button type="button" class="ba-tab" data-scene="2" role="tab" aria-selected="false">03 · Мастер-спальня</button>
           </div>
 
           <div class="ba-modes" role="group" aria-label="Режим просмотра">
@@ -151,9 +151,7 @@
               <span class="ba-video-dot"></span>
               <span id="baVideoStatus">Таймлапс ремонта · с бетона до сдачи</span>
             </div>
-            <video id="baVideo" class="ba-video" muted playsinline preload="metadata" poster="assets/generated/ba-1-before.jpg">
-              <source src="assets/generated/ba-1-video.mp4" type="video/mp4">
-            </video>
+            <video id="baVideo" class="ba-video" src="assets/generated/ba-1-video.mp4" muted playsinline preload="auto" poster="assets/generated/ba-1-before.jpg"></video>
             <div class="ba-video-controls">
               <button type="button" class="ba-icon-btn" id="baReplayBtn">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
