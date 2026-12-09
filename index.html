@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>flipping.moscow — Флиппинг квартир под ключ от агентства SOLD.</title>
+  <meta name="description" content="Инвестируйте в перепродажу квартир в Москве и МО под ключ на условиях 50/50 без фиксированной комиссии. Доходность инвестора от 20% годовых чистыми. Проект агентства недвижимости SOLD.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="flipping.moscow × sold. — Флиппинг квартир под ключ">
+  <meta property="og:description" content="Сотрудничество 50/50 без фиксированной комиссии. Вход от 6 млн ₽, цикл 3–4 месяца, реальные кейсы до 74,1% годовых.">
+  <meta property="og:image" content="https://flipping-moscow-redesign.vercel.app/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="flipping.moscow — проект агентства SOLD">
+        <span class="brand__sold">sold<span>.</span></span>
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span class="brand__domain">flipping.moscow</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#turnkey" class="nav__link">Флиппинг «под ключ»</a>
+        <a href="#transformation" class="nav__link">До / После</a>
+        <a href="#projects" class="nav__link">Проекты</a>
+        <a href="#calculator" class="nav__link">Калькулятор</a>
+        <a href="#school" class="nav__link">Школа</a>
+        <a href="#about" class="nav__link">О нас</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+79777680081" class="header__phone">+7 977 768-00-81</a>
+        <a href="#contact" class="btn btn--primary btn--sm">Обсудить проект</a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#turnkey" class="mobile-menu__link">Флиппинг «под ключ»</a>
+    <a href="#transformation" class="mobile-menu__link">До / После</a>
+    <a href="#projects" class="mobile-menu__link">Проекты</a>
+    <a href="#calculator" class="mobile-menu__link">Калькулятор</a>
+    <a href="#school" class="mobile-menu__link">Школа флиппинга</a>
+    <a href="#about" class="mobile-menu__link">О нас</a>
+    <a href="#contact" class="mobile-menu__link">Контакты</a>
+    <a href="tel:+79777680081" class="btn btn--primary" style="margin-top: 12px;">Позвонить +7 977 768-00-81</a>
+  </div>
+
+  <!-- HERO -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/generated/hero-interior.jpg" alt="" class="hero__img">
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__content">
+        <span class="eyebrow">Проект агентства недвижимости SOLD. · Москва и МО</span>
+        <h1 class="hero__title">
+          Инвестируйте в флиппинг квартир с доходностью от 20% годовых<span class="accent-dot">.</span>
+        </h1>
+        <p class="hero__subtitle">
+          Покупаем ликвидную квартиру ниже рынка, делаем современный ремонт и продаём с прибылью за 3–4 месяца. Сотрудничество на равных 50/50 — комиссию оплачиваете только по факту продажи.
+        </p>
+        <div class="hero__cta">
+          <a href="#calculator" class="btn btn--primary">
+            Рассчитать доходность
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#projects" class="btn btn--ghost">Смотреть реальные проекты</a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero__ledger">
+          <div class="ledger-item">
+            <div class="ledger-item__val">50<span>/</span>50</div>
+            <div class="ledger-item__label">Деление чистой прибыли, 0 ₽ фиксированной комиссии</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-item__val">от 6 <span>млн ₽</span></div>
+            <div class="ledger-item__label">Минимальный бюджет входа в сделку в Москве и МО</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-item__val">3–4 <span>мес.</span></div>
+            <div class="ledger-item__label">Средний цикл проекта (до 3–4 оборотов капитала в год)</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-item__val">4.8 <span>/ 5</span></div>
+            <div class="ledger-item__label">Рейтинг агентства SOLD на Яндекс Картах</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER INTERACTIVE SHOWCASE -->
+    <section class="section" id="transformation">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Как создаётся добавленная стоимость</span>
+            <h2 class="section-title">От голого бетона до готовой квартиры за 98–112 дней<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-lead">
+            Покупаем объекты без отделки, перегородок и разводки коммуникаций. Оптовые закупки и штатные бригады позволяют делать продающий ремонт по себестоимости.
+          </p>
+        </div>
+
+        <div class="ba-controls">
+          <div class="ba-tabs" role="tablist" aria-label="Выбор объекта трансформации">
+            <button type="button" class="ba-tab is-active" data-scene="0" role="tab" aria-selected="true">01 · Кухня-гостиная</button>
+            <button type="button" class="ba-tab" data-scene="1" role="tab" aria-selected="false">02 · Мастер-спальня</button>
+            <button type="button" class="ba-tab" data-scene="2" role="tab" aria-selected="false">03 · Студия под ключ</button>
+          </div>
+
+          <div class="ba-modes" role="group" aria-label="Режим просмотра">
+            <button type="button" class="ba-mode is-active" data-mode="video">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              Видео-таймлапс
+            </button>
+            <button type="button" class="ba-mode" data-mode="slider">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              Слайдер До / После
+            </button>
+          </div>
+        </div>
+
+        <div class="ba-stage" id="baStage">
+          <!-- Video Timelapse Layer -->
+          <div class="ba-video-layer" id="baVideoLayer">
+            <div class="ba-video-badge">
+              <span class="ba-video-dot"></span>
+              <span id="baVideoStatus">Таймлапс ремонта · с бетона до сдачи</span>
+            </div>
+            <video id="baVideo" class="ba-video" muted playsinline preload="metadata" poster="assets/generated/ba-1-before.jpg">
+              <source src="assets/generated/ba-1-video.mp4" type="video/mp4">
+            </video>
+            <div class="ba-video-controls">
+              <button type="button" class="ba-icon-btn" id="baReplayBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+                Повторить
+              </button>
+              <button type="button" class="ba-icon-btn" id="baSwitchSliderBtn">
+                Сравнить вручную
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive Slider Layer -->
+          <div class="ba-compare-layer" id="baCompareLayer" hidden>
+            <img id="baAfterImg" src="assets/generated/ba-1-after.jpg" alt="Интерьер после ремонта" class="ba-img">
+            <img id="baBeforeImg" src="assets/generated/ba-1-before.jpg" alt="Квартира до ремонта" class="ba-img ba-img--before">
+            <span class="ba-label ba-label--before">До · бетон</span>
+            <span class="ba-label ba-label--after">После · готово к продаже</span>
+            <div class="ba-divider" aria-hidden="true"></div>
+            <div class="ba-handle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 3 12 9 6"></polyline>
+                <polyline points="15 6 21 12 15 18"></polyline>
+              </svg>
+            </div>
+            <input type="range" id="baRange" class="ba-range" min="0" max="100" value="50" aria-label="Сравнение состояния до и после ремонта">
+          </div>
+        </div>
+
+        <div class="ba-caption">
+          <span id="baCaptionText"><strong>Визуальный пример трансформации:</strong> бетонная коробка → современный интерьер, который продаётся без торга в первые недели экспозиции.</span>
+          <a href="#projects" style="color: var(--accent); font-weight: 600;">Перейти к реальным сметам проектов →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY FLIPPING VS RENT & NEWBUILD -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Сравнение стратегий в недвижимости</span>
+            <h2 class="section-title">Почему классическая аренда и котлован больше не работают<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-lead">
+            Две самые популярные стратегии на рынке перестали давать ощутимую доходность — капитал либо обесценивается, либо замораживается на годы.
+          </p>
+        </div>
+
+        <div class="contrast-grid">
+          <article class="contrast-card">
+            <div>
+              <span class="contrast-card__tag">Стратегия 01 · Аренда</span>
+              <div class="contrast-card__rate">4–5%</div>
+              <h3 class="contrast-card__name">Покупка под сдачу</h3>
+              <p class="contrast-card__desc">
+                Доходность долгосрочной аренды находится на уровне 4–4,5% годовых — ниже банковских ставок, при постоянных расходах на износ и простой между арендаторами.
+              </p>
+            </div>
+          </article>
+
+          <article class="contrast-card">
+            <div>
+              <span class="contrast-card__tag">Стратегия 02 · Новостройки</span>
+              <div class="contrast-card__rate">2–3 года</div>
+              <h3 class="contrast-card__name">Вход на этапе котлована</h3>
+              <p class="contrast-card__desc">
+                После введения проектного финансирования стартовые цены новостроек Москвы перестали быть инвестиционными, а деньги оказываются заморожены на весь срок стройки.
+              </p>
+            </div>
+          </article>
+
+          <article class="contrast-card contrast-card--featured">
+            <div>
+              <span class="contrast-card__tag">Наш подход · Флиппинг под ключ</span>
+              <div class="contrast-card__rate">от 20%</div>
+              <h3 class="contrast-card__name">Готовый объект + ремонт + продажа</h3>
+              <p class="contrast-card__desc">
+                Покупаем готовую квартиру — риск недостроя равен нулю. За 3–4 месяца выходим в деньги и при желании запускаем следующий проект (3–4 цикла в год).
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TURNKEY TERMS 50/50 + 6-ROLE TEAM -->
+    <section class="section" id="turnkey">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Формат инвестиций «под ключ»</span>
+            <h2 class="section-title">Вы подписываете два договора — остальное делает команда<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-lead">
+            Вы оплачиваете покупку объекта и ремонт напрямую. Мы берём на себя аналитику, торг, юридическую проверку, отделку и продажу.
+          </p>
+        </div>
+
+        <div class="terms-layout">
+          <aside class="terms-panel">
+            <span class="eyebrow">Условия сотрудничества</span>
+            <div class="terms-ratio">50<span>/</span>50</div>
+            <p style="margin: 0; color: var(--text-muted); font-size: 14.5px;">
+              Чистая прибыль с каждого проекта делится поровну. Мы не берём фиксированную комиссию, потому что уверены в результате — чем выгоднее сделка, тем больше зарабатываем вместе.
+            </p>
+            <ul class="terms-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>От 20% годовых чистыми</strong> инвестору после вычета всех расходов, налогов и нашей доли</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Объект оформляется на вас</strong> — ваш ликвидный актив в Москве или МО на каждом этапе</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Минимальный вход от 6 000 000 ₽</strong>, средний срок сделки 3–4 месяца</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Комиссия только по факту продажи</strong> — вы участвуете в подписании ДКП покупки и продажи</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary" style="width: 100%;">Обсудить вход в проект</a>
+          </aside>
+
+          <div class="roles-grid">
+            <article class="role-card">
+              <span class="role-card__num">01 / ПОИСК</span>
+              <h3 class="role-card__title">Аналитик + ИИ-отбор</h3>
+              <p class="role-card__text">
+                Находит самые перспективные объекты ниже рынка с помощью современных аналитических систем. Финальное решение о покупке вы принимаете совместно с нами.
+              </p>
+            </article>
+
+            <article class="role-card">
+              <span class="role-card__num">02 / СДЕЛКА</span>
+              <h3 class="role-card__title">Эксперты sold.moscow</h3>
+              <p class="role-card__text">
+                Проводят жёсткий торг при покупке и организуют масштабную рекламную кампанию при продаже, чтобы закрыть сделку по верхней границе рынка.
+              </p>
+            </article>
+
+            <article class="role-card">
+              <span class="role-card__num">03 / БЕЗОПАСНОСТЬ</span>
+              <h3 class="role-card__title">Профильный юрист</h3>
+              <p class="role-card__text">
+                Проверяет историю объекта, ЕГРН, дееспособность продавца и чистоту расчётов, исключая риски оспаривания и обременений.
+              </p>
+            </article>
+
+            <article class="role-card">
+              <span class="role-card__num">04 / ЭСТЕТИКА</span>
+              <h3 class="role-card__title">Дизайнер интерьеров</h3>
+              <p class="role-card__text">
+                Разрабатывает современный дизайн-проект под целевую аудиторию ЖК, чтобы квартира влюбляла с первых секунд просмотра.
+              </p>
+            </article>
+
+            <article class="role-card">
+              <span class="role-card__num">05 / РЕАЛИЗАЦИЯ</span>
+              <h3 class="role-card__title">Прораб, бригада и технадзор</h3>
+              <p class="role-card__text">
+                Штатные бригады и оптовые закупки материалов позволяют выдерживать смету и сжатые сроки с регулярным контролем качества.
+              </p>
+            </article>
+
+            <article class="role-card">
+              <span class="role-card__num">06 / УПАКОВКА</span>
+              <h3 class="role-card__title">Интерьерный фотограф</h3>
+              <p class="role-card__text">
+                Профессиональная журнальная съёмка и предпродажная подготовка раскрывают все плюсы готовой квартиры и лишают покупателей поводов для торга.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL CASE STUDIES (4 VERIFIED PROJECTS) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Реальные сделки с цифрами</span>
+            <h2 class="section-title">Реализованные проекты флиппинга<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-lead">
+            Открытая экономика по каждому объекту: от цены в объявлении и торга при покупке до расходов на отделку, налогов и итоговой доходности.
+          </p>
+        </div>
+
+        <div class="cases-grid">
+          <!-- Case 1 -->
+          <article class="case-card">
+            <div class="case-card__media">
+              <img src="assets/cases/case1_main.jpg" alt="ЖК Зеленые аллеи — реализованный проект флиппинга 38 м²" loading="lazy">
+              <div class="case-card__badges">
+                <span class="case-pill">Проект 01 · 98 дней</span>
+                <span class="case-pill case-pill--roi">74,1% годовых</span>
+              </div>
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__top">
+                <div>
+                  <h3 class="case-card__title">ЖК «Зеленые аллеи»</h3>
+                  <div class="case-card__meta">1-комн. · 38 м² + лоджия 2,7 м² · 7/17 эт. · с бетона</div>
+                </div>
+              </div>
+              <div class="case-kpis">
+                <div>
+                  <div class="case-kpi__label">Покупка</div>
+                  <div class="case-kpi__val">4 500 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Продажа</div>
+                  <div class="case-kpi__val">6 350 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Прибыль</div>
+                  <div class="case-kpi__val case-kpi__val--profit">+1 053 800 ₽</div>
+                </div>
+              </div>
+              <button type="button" class="case-toggle" aria-expanded="false">
+                <span>Показать полную таблицу расчётов</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="case-ledger" hidden>
+                <div class="case-ledger__row"><span>Цена в объявлении</span><span>4 700 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Цена покупки (торг −200 тыс.)</span><span>4 500 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Отделка (16 315 ₽/м²)</span><span>620 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Пошлины и сделки</span><span>7 200 ₽</span></div>
+                <div class="case-ledger__row"><span>Коммуналка и налоги</span><span>169 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Итоговая продажа за 98 дней</span><span>6 350 000 ₽</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 2 -->
+          <article class="case-card">
+            <div class="case-card__media">
+              <img src="assets/cases/case2_alt.jpg" alt="ЖК Видный город — реализованный проект флиппинга 46 м²" loading="lazy">
+              <div class="case-card__badges">
+                <span class="case-pill">Проект 02 · 105 дней</span>
+                <span class="case-pill case-pill--roi">44,4% годовых</span>
+              </div>
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__top">
+                <div>
+                  <h3 class="case-card__title">ЖК «Видный город»</h3>
+                  <div class="case-card__meta">2-комн. · 46 м² + лоджия 5 м² · 4/8 эт. · с бетона</div>
+                </div>
+              </div>
+              <div class="case-kpis">
+                <div>
+                  <div class="case-kpi__label">Покупка</div>
+                  <div class="case-kpi__val">6 500 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Продажа</div>
+                  <div class="case-kpi__val">8 300 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Прибыль</div>
+                  <div class="case-kpi__val case-kpi__val--profit">+940 800 ₽</div>
+                </div>
+              </div>
+              <button type="button" class="case-toggle" aria-expanded="false">
+                <span>Показать полную таблицу расчётов</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="case-ledger" hidden>
+                <div class="case-ledger__row"><span>Цена в объявлении</span><span>6 650 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Цена покупки (торг −150 тыс.)</span><span>6 500 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Отделка (15 650 ₽/м²)</span><span>720 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Пошлины и сделки</span><span>23 400 ₽</span></div>
+                <div class="case-ledger__row"><span>Коммуналка и налоги</span><span>115 800 ₽</span></div>
+                <div class="case-ledger__row"><span>Итоговая продажа за 105 дней</span><span>8 300 000 ₽</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 3 -->
+          <article class="case-card">
+            <div class="case-card__media">
+              <img src="assets/cases/case3_main.jpg" alt="ЖК Государев дом — реализованный проект флиппинга 41 м²" loading="lazy">
+              <div class="case-card__badges">
+                <span class="case-pill">Проект 03 · 112 дней</span>
+                <span class="case-pill case-pill--roi">58,3% годовых</span>
+              </div>
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__top">
+                <div>
+                  <h3 class="case-card__title">ЖК «Государев дом»</h3>
+                  <div class="case-card__meta">1-комн. · 41 м² + лоджия 4 м² · 2/9 эт. · с бетона</div>
+                </div>
+              </div>
+              <div class="case-kpis">
+                <div>
+                  <div class="case-kpi__label">Покупка</div>
+                  <div class="case-kpi__val">4 130 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Продажа</div>
+                  <div class="case-kpi__val">5 700 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Прибыль</div>
+                  <div class="case-kpi__val case-kpi__val--profit">+865 000 ₽</div>
+                </div>
+              </div>
+              <button type="button" class="case-toggle" aria-expanded="false">
+                <span>Показать полную таблицу расчётов</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="case-ledger" hidden>
+                <div class="case-ledger__row"><span>Цена в объявлении</span><span>4 200 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Цена покупки (торг −70 тыс.)</span><span>4 130 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Отделка (13 900 ₽/м²)</span><span>570 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Пошлины и сделки</span><span>6 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Коммуналка и налоги</span><span>129 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Итоговая продажа за 112 дней</span><span>5 700 000 ₽</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 4 -->
+          <article class="case-card">
+            <div class="case-card__media">
+              <img src="assets/cases/case4_main.jpg" alt="ЖК Зеленые аллеи — реализованный проект флиппинга 36 м²" loading="lazy">
+              <div class="case-card__badges">
+                <span class="case-pill">Проект 04 · 105 дней</span>
+                <span class="case-pill case-pill--roi">58,0% годовых</span>
+              </div>
+            </div>
+            <div class="case-card__body">
+              <div class="case-card__top">
+                <div>
+                  <h3 class="case-card__title">ЖК «Зеленые аллеи» · 36 м²</h3>
+                  <div class="case-card__meta">1-комн. · 36 м² + лоджия 2,8 м² · 5/17 эт. · с бетона</div>
+                </div>
+              </div>
+              <div class="case-kpis">
+                <div>
+                  <div class="case-kpi__label">Покупка</div>
+                  <div class="case-kpi__val">5 050 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Продажа</div>
+                  <div class="case-kpi__val">6 550 000 ₽</div>
+                </div>
+                <div>
+                  <div class="case-kpi__label">Прибыль</div>
+                  <div class="case-kpi__val case-kpi__val--profit">+779 500 ₽</div>
+                </div>
+              </div>
+              <button type="button" class="case-toggle" aria-expanded="false">
+                <span>Показать полную таблицу расчётов</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div class="case-ledger" hidden>
+                <div class="case-ledger__row"><span>Цена в объявлении</span><span>5 200 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Цена покупки (торг −150 тыс.)</span><span>5 050 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Отделка (16 250 ₽/м²)</span><span>585 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Пошлины и сделки</span><span>8 500 ₽</span></div>
+                <div class="case-ledger__row"><span>Коммуналка и налоги</span><span>127 000 ₽</span></div>
+                <div class="case-ledger__row"><span>Итоговая продажа за 105 дней</span><span>6 550 000 ₽</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARATIVE CALCULATOR -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Финансовая модель инвестора</span>
+            <h2 class="section-title">Посчитайте доход и сравните с альтернативами<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-lead">
+            Консервативный расчёт по базовой ставке 20% годовых чистыми инвестору (после всех расходов, налогов и раздела прибыли 50/50).
+          </p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-card">
+            <div style="display: flex; flex-direction: column; gap: 28px;">
+              <div class="slider-group">
+                <div class="slider-header">
+                  <label for="amountRange" class="slider-label">Сумма инвестиций</label>
+                  <span class="slider-value" id="amountVal">10 000 000 ₽</span>
+                </div>
+                <input type="range" id="amountRange" class="range-input" min="6000000" max="100000000" step="1000000" value="10000000">
+                <div class="slider-scale">
+                  <span>6 млн ₽</span>
+                  <span>50 млн ₽</span>
+                  <span>100 млн ₽</span>
+                </div>
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-header">
+                  <label for="monthsRange" class="slider-label">Срок инвестирования</label>
+                  <span class="slider-value" id="monthsVal">12 мес.</span>
+                </div>
+                <input type="range" id="monthsRange" class="range-input" min="4" max="60" step="1" value="12">
+                <div class="slider-scale">
+                  <span>4 мес. (1 проект)</span>
+                  <span>24 мес.</span>
+                  <span>60 мес.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-note">
+              Ориентировочно за выбранный период реализуется <strong id="cyclesCount">3 проекта</strong> по 3–4 месяца. Расчёт ведётся без учёта реинвестирования и по минимальному порогу 20% годовых чистыми.
+            </div>
+          </div>
+
+          <div class="calc-card">
+            <div class="calc-result-main">
+              <div class="calc-result-kicker">Итоговая сумма во флиппинге (от 20% годовых)</div>
+              <div class="calc-result-total" id="flipTotal">12 000 000 ₽</div>
+              <div class="calc-result-profit" id="flipProfit">Чистая прибыль инвестора: +2 000 000 ₽</div>
+            </div>
+
+            <div class="compare-bars">
+              <div class="compare-row compare-row--flip">
+                <div class="compare-row__head">
+                  <span class="compare-row__name">Флиппинг с SOLD (20% годовых)</span>
+                  <span class="compare-row__val" id="barFlipVal">12 000 000 ₽</span>
+                </div>
+                <div class="compare-track"><div class="compare-fill" id="barFlip" style="width: 100%;"></div></div>
+              </div>
+
+              <div class="compare-row">
+                <div class="compare-row__head">
+                  <span class="compare-row__name">Инвестиция в новостройку (10% годовых)</span>
+                  <span class="compare-row__val" id="barNewbuildVal">11 000 000 ₽</span>
+                </div>
+                <div class="compare-track"><div class="compare-fill" id="barNewbuild" style="width: 72%;"></div></div>
+              </div>
+
+              <div class="compare-row">
+                <div class="compare-row__head">
+                  <span class="compare-row__name">Банковский депозит (8% годовых)</span>
+                  <span class="compare-row__val" id="barDepositVal">10 800 000 ₽</span>
+                </div>
+                <div class="compare-track"><div class="compare-fill" id="barDeposit" style="width: 65%;"></div></div>
+              </div>
+
+              <div class="compare-row">
+                <div class="compare-row__head">
+                  <span class="compare-row__name">Сдача квартиры в аренду (5% годовых)</span>
+                  <span class="compare-row__val" id="barRentVal">10 500 000 ₽</span>
+                </div>
+                <div class="compare-track"><div class="compare-fill" id="barRent" style="width: 56%;"></div></div>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="#contact" class="btn btn--primary">Получить подбор объектов</a>
+              <a href="https://t.me/andy_kuz" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">Написать в Telegram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLIPPING SCHOOL + TELEGRAM @SOLDMOSCOW -->
+    <section class="section" id="school">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Открытая база знаний без инфокурсов</span>
+            <h2 class="section-title">Школа флиппинга и канал SOLD<span class="accent-dot">.</span></h2>
+          </div>
+          <p class="section-lead">
+            Мы не продаём «волшебные таблетки» за 150 000 ₽ — всю практику по финансовым моделям, подбору и ошибкам публикуем в открытом доступе.
+          </p>
+        </div>
+
+        <div class="school-grid">
+          <div class="articles-list">
+            <a href="https://flipping.moscow/%d1%81%d1%82%d0%b0%d1%82%d1%8c%d1%8f-%e2%84%967-%d0%ba%d0%b0%d0%ba-%d0%b7%d0%b0%d1%80%d0%b0%d0%b1%d0%be%d1%82%d0%b0%d1%82%d1%8c-%d0%bd%d0%b0-%d1%84%d0%bb%d0%b8%d0%bf%d0%bf%d0%b8%d0%bd%d0%b3%d0%b5/" target="_blank" rel="noopener noreferrer" class="article-row">
+              <span class="article-row__num">№ 07</span>
+              <span class="article-row__title">Как заработать на флиппинге? Составляем финансовую модель</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="https://flipping.moscow/%d1%81%d1%82%d0%b0%d1%82%d1%8c%d1%8f-%e2%84%968-%d1%84%d0%bb%d0%b8%d0%bf%d0%bf%d0%b8%d0%bd%d0%b3-%d0%b4%d0%b8%d0%b7%d0%b0%d0%b9%d0%bd/" target="_blank" rel="noopener noreferrer" class="article-row">
+              <span class="article-row__num">№ 08</span>
+              <span class="article-row__title">Какой стиль дизайна выбрать для флиппинга? Учимся у застройщиков</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="https://flipping.moscow/8-etapov-flipping-kvartir/" target="_blank" rel="noopener noreferrer" class="article-row">
+              <span class="article-row__num">№ 05</span>
+              <span class="article-row__title">Флиппинг квартиры: 8 этапов реализации проекта</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="https://flipping.moscow/flipping-kvartir-oshibki/" target="_blank" rel="noopener noreferrer" class="article-row">
+              <span class="article-row__num">№ 04</span>
+              <span class="article-row__title">8 основных ошибок при реализации флиппинг-проекта</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="https://flipping.moscow/flipping-podgotovka-perviy-proekt/" target="_blank" rel="noopener noreferrer" class="article-row">
+              <span class="article-row__num">№ 03</span>
+              <span class="article-row__title">Первый проект во флиппинге: как подготовиться к сделке</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="https://flipping.moscow/flipping-kvartir-glavnie-pravila/" target="_blank" rel="noopener noreferrer" class="article-row">
+              <span class="article-row__num">№ 02</span>
+              <span class="article-row__title">5 главных правил флиппинга для начинающих</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+          </div>
+
+          <aside class="channel-card">
+            <span class="channel-card__badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"></path><path d="M22 2L15 22L11 13L2 9L22 2Z"></path></svg>
+              Telegram-канал @soldmoscow
+            </span>
+            <h3 class="channel-card__title">Живая практика московских сделок</h3>
+            <p class="channel-card__text">
+              В канале агентства SOLD публикуем реальные разборы проверок квартир, динамику цен на вторичку и кейсы по защите покупателей.
+            </p>
+            <div class="channel-topics">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                Как выявили поддельную справку ПНД в день сделки и остановили покупку
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                10 просмотров и 0 предложений — почему квартира не продаётся
+              </span>
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                Чек-лист проверки квартиры по ренте и защиты расчётов
+              </span>
+            </div>
+            <a href="https://t.me/soldmoscow" target="_blank" rel="noopener noreferrer" class="btn btn--ghost" style="width: 100%;">
+              Читать @soldmoscow
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SOLD. AGENCY -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-photo-frame">
+            <img src="assets/brand/sold_office.jpg" alt="Команда агентства недвижимости SOLD в офисе в БЦ Полином" loading="lazy">
+            <div class="about-photo-caption">
+              <span>Команда агентства SOLD.</span>
+              <span>Варшавское ш., 42 · БЦ «Полином»</span>
+            </div>
+          </div>
+
+          <div>
+            <span class="eyebrow">О компании</span>
+            <h2 class="section-title" style="margin-bottom: 18px;">Проект агентства недвижимости sold<span class="accent-dot">.</span></h2>
+            <p style="margin: 0 0 16px; color: var(--text-muted); font-size: 15px; line-height: 1.65;">
+              Наша основная деятельность — агентство недвижимости <strong>SOLD</strong>. Помимо флиппинга «под ключ», сопровождаем классическую покупку, продажу и подбор инвестиционной недвижимости в Москве и Подмосковье.
+            </p>
+            <p style="margin: 0; color: var(--text-muted); font-size: 15px; line-height: 1.65;">
+              Работаем по принципу открытого ценообразования и прямого контроля качества: у нас выделена отдельная линия службы контроля качества (<a href="tel:+79252122212" style="color: var(--text); text-decoration: underline;">+7 925 212-22-12</a>), куда клиент может обратиться по любому вопросу.
+            </p>
+
+            <div class="about-facts">
+              <div class="about-fact">
+                <div class="about-fact__val">4.8 <span>/ 5</span></div>
+                <div class="about-fact__label">Средняя оценка клиентов на Яндекс Картах</div>
+              </div>
+              <div class="about-fact">
+                <div class="about-fact__val">БЦ <span>Полином</span></div>
+                <div class="about-fact__label">Варшавское ш., 42, оф. 212 (м. Нагатинская)</div>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="https://sold.moscow/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">Перейти на сайт sold.moscow</a>
+              <a href="#contact" class="btn btn--primary">Записаться на кофе в офис</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Частые вопросы инвесторов</span>
+            <h2 class="section-title">Честно о рисках и экономике<span class="accent-dot">.</span></h2>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span>А если мы не сможем выгодно продать квартиру? Какие риски у флиппинга?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-a">
+              Рисков у флиппинга значительно меньше, чем у инвестирования в новостройки: вы покупаете готовый объект, поэтому риск недостроя или долгостроя равен 0%. Проект краткосрочный — даже если рынок корректируется, выгоднее дать небольшую скидку, быстро выйти в деньги и зайти в следующий объект. За счёт оптимизации каждого этапа сработать даже в ноль крайне сложно.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Не верю, что это прибыльно — ремонт сейчас обходится в уйму денег.</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-a" hidden>
+              Если делать ремонт в одной квартире без проверенной бригады и понимания смет, с вероятностью 99% вы переплатите. Но когда работают штатные бригады с постоянным потоком объектов, материалы закупаются по оптовым ценам, а технадзор контролирует сроки и качество — себестоимость отделки держится на уровне 14–16 тыс. ₽/м² в наших типовых проектах.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Откуда вообще появляется прибыль во флиппинге?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-a" hidden>
+              Прибыль складывается на каждом этапе: поиск недооценённого объекта и максимальный торг при покупке, визуально продающий ремонт по себестоимости, предпродажная подготовка и профессиональная фотосъёмка — и главное, высокая скорость всего цикла (98–112 дней).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Если всё так понятно, почему каждый второй не занимается флиппингом?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </button>
+            <div class="faq-a" hidden>
+              Процесс предсказуем только тогда, когда его ведёт слаженная команда. В одиночку легко ошибиться хотя бы на одном звене — купить неликвидную планировку, нарваться на недобросовестную бригаду или выйти за бюджет ремонта. Именно поэтому успешные проекты почти всегда делают профильные агентства и строители.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Свяжитесь с нами</span>
+            <h2 class="section-title" style="margin-bottom: 16px;">Обсудим ваш первый проект в офисе или онлайн<span class="accent-dot">.</span></h2>
+            <p style="margin: 0; color: var(--text-muted); font-size: 15px; max-width: 480px;">
+              Приглашаем на кофе в офис SOLD: г. Москва, Варшавское шоссе, д. 42 (БЦ «Полином»), офис 212, 2 этаж (м. Нагатинская). Пн–Пт 10:00–20:00.
+            </p>
+
+            <div class="contact-cards">
+              <a href="https://t.me/andy_kuz" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <span class="contact-tile__label">Telegram · Флиппинг</span>
+                <span class="contact-tile__val">@andy_kuz</span>
+              </a>
+              <a href="tel:+79777680081" class="contact-tile">
+                <span class="contact-tile__label">Телефон · Флиппинг</span>
+                <span class="contact-tile__val">+7 977 768-00-81</span>
+              </a>
+              <a href="https://wa.me/79252122212" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <span class="contact-tile__label">WhatsApp · Контроль качества</span>
+                <span class="contact-tile__val">+7 925 212-22-12</span>
+              </a>
+              <a href="tel:+74959436655" class="contact-tile">
+                <span class="contact-tile__label">Офис агентства SOLD</span>
+                <span class="contact-tile__val">+7 (495) 943-66-55</span>
+              </a>
+              <a href="https://t.me/soldmoscow" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <span class="contact-tile__label">Telegram-канал</span>
+                <span class="contact-tile__val">@soldmoscow</span>
+              </a>
+              <a href="mailto:office@sold.moscow" class="contact-tile">
+                <span class="contact-tile__label">Электронная почта</span>
+                <span class="contact-tile__val">office@sold.moscow</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="lead-form" id="leadForm">
+            <h3 class="lead-form__title">Запросить расчёт и актуальные лоты</h3>
+            <div class="field">
+              <label for="leadName">Ваше имя</label>
+              <input type="text" id="leadName" name="name" placeholder="Например, Алексей" required>
+            </div>
+            <div class="field">
+              <label for="leadContact">Телефон или Telegram</label>
+              <input type="text" id="leadContact" name="contact" placeholder="+7 (999) 000-00-00 или @username" required>
+            </div>
+            <div class="field">
+              <label for="leadBudget">Планируемый бюджет</label>
+              <select id="leadBudget" name="budget">
+                <option value="6–10 млн ₽">6 – 10 млн ₽</option>
+                <option value="10–20 млн ₽" selected>10 – 20 млн ₽</option>
+                <option value="20–50 млн ₽">20 – 50 млн ₽</option>
+                <option value="От 50 млн ₽">От 50 млн ₽</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width: 100%; margin-top: 6px;">
+              Получить финмодель и подбор объектов
+            </button>
+            <div class="form-status" id="formStatus" hidden>
+              Заявка сформирована. Для мгновенного ответа напишите напрямую в Telegram <a href="https://t.me/andy_kuz" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">@andy_kuz</a> или позвоните <a href="tel:+79777680081" style="text-decoration: underline;">+7 977 768-00-81</a>.
+            </div>
+            <span style="font-size: 12px; color: var(--text-dim);">
+              Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности. Без спама — только расчёт по объектам.
+            </span>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div style="display: flex; align-items: center; gap: 14px;">
+        <span class="brand__sold" style="font-size: 18px;">sold<span>.</span></span>
+        <span>FLIPPING.MOSCOW · © 2026</span>
+      </div>
+      <div class="footer__links">
+        <a href="https://sold.moscow/" target="_blank" rel="noopener noreferrer">Агентство SOLD</a>
+        <a href="https://t.me/soldmoscow" target="_blank" rel="noopener noreferrer">Канал @soldmoscow</a>
+        <a href="https://t.me/andy_kuz" target="_blank" rel="noopener noreferrer">Telegram @andy_kuz</a>
+        <a href="tel:+79777680081">+7 977 768-00-81</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
